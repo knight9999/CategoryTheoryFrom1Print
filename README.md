@@ -2,7 +2,10 @@
 
 圏論の入門テキスト「1から始める圏論の初歩」（著者: ぽつきち）の PDF を公開しています。
 
-- PDF: [CategoryTheoryFrom1.pdf](CategoryTheoryFrom1.pdf)
+- 最新版（第1.1版、改訂中）: [CategoryTheoryFrom1-v1.1.pdf](CategoryTheoryFrom1-v1.1.pdf)
+- 第1.0版（ゼミで使用中の版。今後は変更しません）: [CategoryTheoryFrom1.pdf](CategoryTheoryFrom1.pdf)
+
+第1.0版は git のタグ `v1.0` でも取り出せます。第1.1版はページ番号・定理番号が第1.0版とずれることがあります。
 
 ## ライセンス
 
